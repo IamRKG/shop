@@ -2,7 +2,9 @@
   "name": "@shop/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "clean": "rm -rf node_modules/.cache .nx/cache dist"
+  },
   "private": true,
   "dependencies": {
     "react": "19.0.0",
@@ -11,11 +13,13 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.8.0",
+    "@module-federation/enhanced": "^0.18.0",
     "@nx/devkit": "21.4.0",
     "@nx/eslint": "21.4.0",
     "@nx/eslint-plugin": "21.4.0",
     "@nx/jest": "21.4.0",
     "@nx/js": "21.4.0",
+    "@nx/module-federation": "21.4.0",
     "@nx/playwright": "21.4.0",
     "@nx/react": "21.4.0",
     "@nx/rspack": "21.4.0",
@@ -33,6 +37,7 @@
     "@swc/helpers": "~0.5.11",
     "@testing-library/dom": "10.4.0",
     "@testing-library/react": "16.1.0",
+    "@types/jest": "^30.0.0",
     "@types/node": "^20.0.0",
     "@types/react": "19.0.0",
     "@types/react-dom": "19.0.0",
@@ -40,6 +45,7 @@
     "@vitest/coverage-v8": "^3.0.5",
     "@vitest/ui": "^3.0.0",
     "autoprefixer": "10.4.13",
+    "babel-jest": "^30.0.2",
     "eslint": "^9.8.0",
     "eslint-config-prettier": "^10.0.0",
     "eslint-plugin-import": "2.31.0",
@@ -47,6 +53,9 @@
     "eslint-plugin-playwright": "^1.6.2",
     "eslint-plugin-react": "7.35.0",
     "eslint-plugin-react-hooks": "5.0.0",
+    "jest": "^30.0.2",
+    "jest-environment-jsdom": "^30.0.2",
+    "jest-util": "^30.0.2",
     "jiti": "2.4.2",
     "jsdom": "~22.1.0",
     "nx": "21.4.0",
@@ -54,6 +63,8 @@
     "prettier": "^2.6.2",
     "react-refresh": "~0.14.0",
     "tailwindcss": "3.4.3",
+    "ts-jest": "^29.4.0",
+    "ts-node": "10.9.1",
     "tslib": "^2.3.0",
     "typescript": "~5.8.2",
     "typescript-eslint": "^8.29.0",
@@ -61,6 +72,7 @@
     "vitest": "^3.0.0"
   },
   "workspaces": [
-    "apps/*"
+    "apps/*",
+    "apps/react/with-remotes/*"
   ]
 }

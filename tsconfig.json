@@ -4,10 +4,34 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/demo-e2e"
+      "path": "./apps/react/with-remotes/shell-e2e"
     },
     {
-      "path": "./apps/demo"
+      "path": "./apps/react/with-remotes/shell"
+    },
+    {
+      "path": "./apps/react/with-remotes/catalog-e2e"
+    },
+    {
+      "path": "./apps/react/with-remotes/catalog"
+    },
+    {
+      "path": "./apps/react/with-remotes/cart-e2e"
+    },
+    {
+      "path": "./apps/react/with-remotes/cart"
+    },
+    {
+      "path": "./apps/react/with-remotes/auth-e2e"
+    },
+    {
+      "path": "./apps/react/with-remotes/auth"
+    },
+    {
+      "path": "./apps/react/with-remotes/account-e2e"
+    },
+    {
+      "path": "./apps/react/with-remotes/account"
     }
   ]
 }

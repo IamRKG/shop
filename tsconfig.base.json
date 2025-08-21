@@ -16,6 +16,13 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["development"]
+    "customConditions": ["development"],
+    "paths": {
+      "account/Module": ["apps/react/with-remotes/account/src/remote-entry.ts"],
+      "auth/Module": ["apps/react/with-remotes/auth/src/remote-entry.ts"],
+      "cart/Module": ["apps/react/with-remotes/cart/src/remote-entry.ts"],
+      "catalog/Module": ["apps/react/with-remotes/catalog/src/remote-entry.ts"]
+    },
+    "baseUrl": "."
   }
 }
